@@ -1,0 +1,23 @@
+
+# H1 stands for Heading 1
+# H1 stands for Heading 1j
+# H1 stands for Heading 1
+## h2 stands for Heading 2
+# H1 stands for Heading 1
+### h3 stands for Heading 3
+
+Hyperlink (): click the Hyperlink icon to hyperlink any text. 
+Main drawback here is we have to type the link text in the pane and then we have to give URL in the tab. Dragging any particular text and clicking the hyperlink option will not directly allows us to insert the link in the selected text.
+Image(): You can insert your desired image by entering the image URL, optionally you can give the ALT text for that image too.
+Bold
+Italics
+COde: inline code, you can use code icon or use backticks (`sample code`)
+Unordered list
+Ordered list
+Blockquote: You can use the blockquote icon or use greater than '>' to add blockquote to your content
+
+Horizontal line: You can use the Horizontal line icon or use the *** or --- to insert the horizontal line between your content.
+
+
+
+
